@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+coverage/
+uploads/
+
+/backend/.env
+/backend/node_modules/
+/backend/package-lock.json
+
+/frontend/dist/
+/frontend/.env
+/frontend/node_modules/
+/frontend/package-lock.json
